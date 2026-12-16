@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Peniel Assembly · Worship Hub | Tamil, Telugu, Hindi & Malayalam Lyrics + PPTs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #18181b;
+    --muted: #52525b;
+    --brand: #8e4e00;
+    --brand-dark: #2e1500;
+    --brand-soft: #ffeee2;
+    --brand-line: #c87d32;
+    --dark: #1c1917;
+    --paper: #faf9f6;
+    --panel: #f6f4ef;
+    --chip: #f1efea;
+    --line: #e7e4dd;
+    --line-strong: #d6d3cd;
+    --white: #ffffff;
+    --radius-lg: 24px;
+    --radius-md: 12px;
+    --radius-pill: 9999px;
+    --shadow-lg: 0 20px 25px -5px rgba(0,0,0,.1), 0 8px 10px -6px rgba(0,0,0,.1);
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-mono: 'Source Code Pro', ui-monospace, Menlo, monospace;
+    --font-tamil: 'Noto Sans Tamil', 'Plus Jakarta Sans', sans-serif;
+    --font-telugu: 'Noto Sans Telugu', 'Plus Jakarta Sans', sans-serif;
+    --font-deva: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+    --font-mlm: 'Noto Sans Malayalam', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body {
+    font-family: var(--font-body);
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; border: none; background: none; }
+  img { max-width: 100%; display: block; }
+
+  .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: 'liga';
+    vertical-align: middle;
+  }
+
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+  .display { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.5px; font-variation-settings: "SOFT" 0, "WONK" 1; }
+  .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: var(--brand); }
+  .section { padding: 96px 0; }
+  .section-head { max-width: 672px; margin: 0 auto 56px; text-align: center; }
+  .section-head h2 { font-size: 40px; line-height: 1.2; margin: 12px 0; }
+  .section-head p { color: var(--muted); font-size: 16px; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 12px 24px; border-radius: 10px; font-weight: 600; font-size: 14px;
+    letter-spacing: 0.1px; transition: transform .15s ease, background .2s ease, box-shadow .2s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: #7a4200; }
+  .btn-ghost { background: var(--paper); border: 1px solid var(--line-strong); color: var(--ink); }
+  .btn-ghost:hover { background: var(--chip); }
+  .btn-pill { border-radius: var(--radius-pill); background: var(--chip); border: 1px solid var(--line-strong); color: var(--ink); padding: 10px 20px; }
+  .btn:disabled { opacity: .6; cursor: wait; transform: none; }
+
+  .pill {
+    display: inline-flex; align-items: center; padding: 7px 17px; border-radius: var(--radius-pill);
+    font-size: 12px; font-weight: 600; letter-spacing: .3px; background: var(--chip);
+    border: 1px solid var(--line); color: var(--ink); transition: all .15s ease;
+  }
+  .pill:hover { border-color: var(--line-strong); }
+  .pill.active { background: var(--dark); border-color: var(--dark); color: var(--paper); }
+  .pill.accent { background: var(--brand-soft); border-color: var(--brand-line); color: var(--brand-dark); }
+  .pill.accent.active { background: var(--brand-dark); border-color: var(--brand-dark); color: var(--brand-soft); }
+
+  /* ---------- Header ---------- */
+  header.site {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(250, 249, 246, .85);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner { height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 32px; max-width: 1280px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 8px; }
+  .brand-mark { width: 36px; height: 36px; border-radius: 10px; background: var(--dark); display: flex; align-items: center; justify-content: center; color: var(--paper); box-shadow: 0 1px 1px #0000000d; }
+  .brand-name { font-family: var(--font-display); font-weight: 600; font-size: 20px; letter-spacing: -0.5px; color: #18181b; white-space: nowrap; }
+  .nav-links { display: flex; align-items: center; gap: 24px; }
+  .nav-links > a, .nav-links > .dropdown > button {
+    font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: .1px; white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 4px; padding: 8px 0;
+  }
+  .nav-links > a:hover, .nav-links > .dropdown > button:hover { color: var(--ink); }
+  .dropdown { position: relative; }
+  .dropdown-menu {
+    position: absolute; top: calc(100% + 8px); left: 0; min-width: 180px;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg); padding: 6px; display: none; z-index: 60;
+  }
+  .dropdown-menu.open { display: block; }
+  .dropdown-menu button { display: block; width: 100%; text-align: left; padding: 9px 12px; border-radius: 8px; font-size: 14px; font-weight: 600; color: var(--ink); }
+  .dropdown-menu button:hover { background: var(--chip); }
+  .nav-actions { display: flex; align-items: center; gap: 8px; }
+  .nav-actions .link-plain { padding: 12px; font-size: 14px; font-weight: 600; }
+  .nav-toggle { display: none; }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: 80px 0 96px; }
+  .hero-inner { max-width: 1024px; margin: 0 auto; padding: 0 0; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+  .hero h1 { font-size: 52px; line-height: 60px; text-align: center; max-width: 896px; }
+  .hero-sub { font-size: 18px; line-height: 28px; color: var(--muted); text-align: center; max-width: 768px; }
+  .search-wrap { width: 100%; max-width: 896px; padding-top: 8px; }
+  .search-card {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg); padding: 9px; display: flex; align-items: center; gap: 8px;
+    position: relative; flex-wrap: wrap;
+  }
+  .search-field { flex: 1 1 320px; position: relative; min-width: 0; }
+  .search-field .material-symbols-outlined { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+  .search-field input {
+    width: 100%; height: 48px; border: none; outline: none; background: transparent;
+    padding: 0 16px 0 48px; font-size: 15px; color: var(--ink);
+  }
+  .search-field input::placeholder { color: var(--muted); }
+  .search-btn { background: var(--brand); color: #fff; border-radius: 16px; padding: 12px 24px; font-size: 14px; font-weight: 600; }
+  .search-btn:hover { background: #7a4200; }
+  .filters { margin-top: 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; padding-top: 8px; }
+
+  /* Preview card */
+  .preview-card {
+    margin-top: 56px; background: var(--paper); border: 1px solid var(--line);
+    border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden;
+  }
+  .preview-bar {
+    background: var(--chip); border-bottom: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;
+    padding: 12px 24px 13px;
+  }
+  .preview-bar-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .preview-bar-left h3 { font-size: 16px; font-weight: 600; }
+  .lang-badge { background: var(--brand-soft); color: var(--brand-dark); padding: 2px 10px; border-radius: var(--radius-pill); font-size: 12px; font-weight: 600; letter-spacing: .3px; }
+  .key-text { font-family: var(--font-mono); font-size: 12px; font-weight: 500; color: var(--muted); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; }
+  .split-left { background: var(--paper); border-right: 1px solid var(--line); padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+  .split-right { background: var(--paper); padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+  .lyric-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px; }
+  .verse-label { font-size: 12px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: var(--brand); }
+  .chord-toggle { display: inline-flex; align-items: center; gap: 4px; padding: 5px 11px; border-radius: var(--radius-pill); background: var(--brand-soft); border: 1px solid var(--brand-line); color: var(--brand-dark); font-size: 12px; font-weight: 600; }
+  .chord-strip { display: flex; gap: 8px; }
+  .chord-card { flex: 1; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 11px; display: flex; gap: 8px; align-items: flex-start; }
+  .chord-card .material-symbols-outlined { color: var(--ink); font-size: 16px; margin-top: 2px; }
+  .chord-card small { display: block; font-size: 12px; font-weight: 600; color: var(--ink); letter-spacing: .3px; }
+  .chord-card .mono { display: block; font-family: var(--font-mono); font-size: 12px; color: var(--brand); font-weight: 500; }
+  .chord-card .desc { display: block; font-size: 13px; color: var(--muted); }
+  .lyric-block { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; height: 150px; overflow: hidden; }
+  .lyric-block.tall { height: auto; padding: 16px; }
+  .lyric-line { position: absolute; font-size: 18px; white-space: nowrap; }
+  .lyric-line .chord { position: absolute; top: -16px; left: 0; font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--brand-dark); background: var(--brand-soft); border-radius: 10px; padding: 2px 6px; }
+  .lyric-stack { display: none; }
+  .lyric-stack.show { display: block; }
+  .lyric-full { position: relative; height: 520px; }
+  .lyric-lines { position: relative; height: 120px; }
+  .translit { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .translit h4 { font-size: 12px; font-weight: 600; letter-spacing: .3px; margin-bottom: 8px; }
+  .translit p { font-size: 15px; color: var(--muted); line-height: 1.8; }
+  .translit .c { font-family: var(--font-mono); font-weight: 600; color: var(--brand); font-size: 12px; margin-right: 4px; }
+  .copy-row { display: flex; justify-content: flex-end; padding-top: 8px; border-top: 1px solid var(--line); }
+  .copy-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--ink); padding: 6px 4px; }
+
+  /* Slide preview */
+  .theme-row { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .theme-row .label { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 8px; }
+  .theme-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+  .theme-btn { padding: 5px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; border: 1px solid var(--line-strong); background: var(--paper); color: var(--ink); }
+  .theme-btn.active { background: var(--dark); color: var(--paper); border-color: var(--dark); }
+  .slide-meta { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: var(--muted); }
+  .slide {
+    position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,.15); display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; padding: 24px; gap: 14px;
+    transition: background .3s ease, color .3s ease;
+    --s-bg: #14181f; --s-fg: #f8fafc; --s-accent: #c87d32;
+    background: var(--s-bg); color: var(--s-fg);
+  }
+  .slide-tag { position: absolute; top: 12px; left: 16px; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--s-accent); }
+  .slide-title { font-family: var(--font-tamil); font-size: clamp(16px, 2.6vw, 26px); font-weight: 600; line-height: 1.5; }
+  .slide-sub { font-size: clamp(11px, 1.6vw, 14px); opacity: .8; }
+  .slide-foot { position: absolute; bottom: 12px; left: 0; right: 0; font-size: 11px; opacity: .6; }
+  .slide-controls { display: flex; align-items: center; gap: 8px; }
+  .slide-controls .nav-btn { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--paper); display: flex; align-items: center; justify-content: center; }
+  .slide-controls .nav-btn:hover { background: var(--chip); }
+  .download-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .download-btn { background: var(--dark); color: var(--paper); border-radius: 10px; padding: 10px 18px; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; }
+  .download-btn:hover { background: #2a2521; }
+  .mini-note { font-size: 13px; color: var(--muted); }
+
+  /* ---------- Languages ---------- */
+  .languages { background: var(--paper); }
+  .lang-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .lang-card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-md);
+    padding: 25px; display: flex; flex-direction: column; gap: 16px; min-height: 226px;
+    transition: transform .15s ease, box-shadow .2s ease;
+  }
+  .lang-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+  .lang-card .native { font-size: 26px; line-height: 1.4; font-weight: 600; color: var(--ink); }
+  .lang-card .native.tamil { font-family: var(--font-tamil); }
+  .lang-card .native.telugu { font-family: var(--font-telugu); }
+  .lang-card .native.hindi { font-family: var(--font-deva); }
+  .lang-card .native.malayalam { font-family: var(--font-mlm); }
+  .lang-card h3 { font-size: 16px; font-weight: 600; }
+  .lang-card p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .lang-card .browse { margin-top: auto; display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 600; color: var(--brand); }
+
+  /* ---------- Artists & churches ---------- */
+  .split-dir { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+  .dir-head h2 { font-size: 36px; line-height: 1.2; margin: 12px 0; }
+  .dir-head p { color: var(--muted); font-size: 16px; max-width: 540px; }
+  .artist-card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-md);
+    padding: 17px; display: flex; align-items: center; gap: 16px; margin-bottom: 16px; justify-content: space-between;
+  }
+  .artist-info { display: flex; gap: 16px; align-items: center; min-width: 0; }
+  .avatar {
+    width: 56px; height: 56px; border-radius: 50%; flex: 0 0 56px; display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 600; font-size: 18px; color: var(--brand-dark); background: var(--brand-soft); border: 1px solid var(--brand-line);
+  }
+  .artist-info h4 { font-size: 16px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+  .artist-info p { font-size: 14px; color: var(--muted); }
+  .count-badge { background: var(--paper); border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 13px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .add-artist-card {
+    background: var(--paper); border: 1px dashed var(--line-strong); border-radius: var(--radius-md);
+    padding: 17px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start;
+  }
+  .add-artist-card .row { display: flex; align-items: center; gap: 16px; }
+  .add-icon { width: 44px; height: 44px; border-radius: 10px; background: var(--brand-soft); color: var(--brand-dark); display: flex; align-items: center; justify-content: center; flex: 0 0 44px; }
+  .add-artist-card h4 { font-size: 16px; font-weight: 600; }
+  .add-artist-card p { font-size: 14px; color: var(--muted); }
+  .church-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 25px; margin-bottom: 20px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .church-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .church-top h4 { font-size: 18px; font-weight: 600; }
+  .church-meta { display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .church-meta .material-symbols-outlined { font-size: 15px; }
+  .city-badge { background: var(--panel); border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 13px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .church-bottom { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 16px; gap: 12px; flex-wrap: wrap; }
+  .church-bottom .lang-tag { background: var(--panel); border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 13px; font-size: 12px; font-weight: 600; }
+  .church-bottom a { font-size: 14px; font-weight: 600; color: var(--brand); }
+  .dir-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: var(--muted); padding-top: 8px; flex-wrap: wrap; }
+  .dir-footer a { color: var(--brand); font-weight: 600; }
+
+  /* ---------- Planning ---------- */
+  .planning { background: var(--paper); }
+  .planning-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; align-items: start; }
+  .planning h2 { font-size: 40px; line-height: 1.2; margin: 12px 0; }
+  .planning-story p { color: var(--muted); font-size: 16px; line-height: 1.7; margin-top: 24px; }
+  .planning-story .link-arrow { display: inline-flex; gap: 8px; margin-top: 24px; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .feature-stack { display: flex; flex-direction: column; gap: 16px; }
+  .feature {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-md);
+    padding: 25px; display: flex; gap: 24px; align-items: flex-start;
+  }
+  .feature-icon { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 10px; background: var(--dark); color: var(--paper); display: flex; align-items: center; justify-content: center; }
+  .feature h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+  .feature p { font-size: 15px; color: var(--muted); line-height: 1.6; }
+
+  /* ---------- Free ---------- */
+  .free-card {
+    max-width: 896px; margin: 0 auto; background: var(--paper); border: 1px solid var(--line);
+    border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); padding: 50px;
+  }
+  .free-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+  .free-head .tag-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .free-head .tag { background: var(--brand-soft); color: var(--brand-dark); font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: var(--radius-pill); }
+  .free-head .tag-code { font-family: var(--font-mono); font-size: 12px; font-weight: 500; color: var(--muted); }
+  .free-head h3 { font-size: 24px; line-height: 1.3; margin-top: 12px; }
+  .price { text-align: right; }
+  .price .amt { font-family: var(--font-display); font-size: 48px; font-weight: 600; line-height: 1; }
+  .price .per { font-size: 14px; color: var(--muted); }
+  .benefits { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 32px; margin-top: 32px; }
+  .benefits li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--ink); }
+  .benefits li .material-symbols-outlined { color: var(--brand); font-size: 18px; margin-top: 2px; }
+  .free-foot { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .free-foot p { font-size: 14px; color: var(--muted); }
+
+  /* ---------- Reviews ---------- */
+  .reviews { background: var(--paper); }
+  .review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .review {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-md);
+    padding: 25px; display: flex; flex-direction: column; gap: 16px; justify-content: space-between;
+  }
+  .stars { display: flex; gap: 2px; color: var(--brand); }
+  .stars .material-symbols-outlined { font-size: 16px; font-variation-settings: 'FILL' 1; }
+  .review blockquote { font-size: 15px; line-height: 1.6; color: var(--ink); }
+  .review footer { border-top: 1px solid var(--line); padding-top: 12px; }
+  .review footer strong { display: block; font-size: 14px; font-weight: 600; }
+  .review footer span { font-size: 13px; color: var(--muted); }
+  .reviews-foot { text-align: center; margin-top: 32px; }
+  .reviews-foot a { display: inline-flex; gap: 8px; font-size: 14px; font-weight: 600; color: var(--brand); }
+
+  /* ---------- Sign-up ---------- */
+  .signup { padding: 80px 0 96px; background: var(--paper); }
+  .signup-card {
+    background: var(--dark); border-radius: var(--radius-lg); overflow: hidden;
+    display: grid; grid-template-columns: 1fr 1fr; box-shadow: var(--shadow-lg);
+  }
+  .signup-copy { padding: 56px 48px; color: var(--paper); display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+  .signup-copy h2 { font-size: 36px; line-height: 1.2; }
+  .signup-copy p { font-size: 16px; line-height: 1.7; color: #d6d3cdcc; }
+  .signup-panel { background: var(--paper); padding: 48px; display: flex; flex-direction: column; gap: 20px; }
+  .gmail-btn {
+    width: 100%; background: var(--white); border: 1px solid var(--line-strong); color: var(--ink);
+    padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 14px;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+  }
+  .gmail-btn:hover { background: var(--chip); }
+  .gmail-btn svg { width: 20px; height: 20px; }
+  .or-divider { display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--muted); }
+  .or-divider::before, .or-divider::after { content: ''; flex: 1; height: 1px; background: var(--line-strong); }
+  form.signup-form { display: flex; flex-direction: column; gap: 18px; }
+  .field label.lbl { display: block; font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+  .field input[type="text"], .field select {
+    width: 100%; height: 46px; border: 1px solid var(--line-strong); border-radius: 10px;
+    padding: 0 16px; background: var(--white); font-size: 15px; outline: none; transition: border-color .2s, box-shadow .2s;
+  }
+  .field input:focus, .field select:focus { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(142,78,0,.15); }
+  .options { display: flex; flex-wrap: wrap; gap: 8px; }
+  .options input { position: absolute; opacity: 0; pointer-events: none; }
+  .options label { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: var(--radius-pill); border: 1px solid var(--line-strong); background: var(--white); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .options input:checked + label { background: var(--brand-soft); border-color: var(--brand); color: var(--brand-dark); }
+  .options input:focus-visible + label { outline: 2px solid var(--brand); outline-offset: 2px; }
+  .form-status { font-size: 14px; min-height: 20px; }
+  .form-status.ok { color: #166534; }
+  .form-status.err { color: #b91c1c; }
+  .submit-btn { width: 100%; padding: 14px 20px; font-size: 15px; }
+  .fine { font-size: 12px; color: var(--muted); text-align: center; }
+
+  /* ---------- Footer ---------- */
+  footer.site-footer { background: var(--paper); border-top: 1px solid var(--line); padding: 64px 0 32px; }
+  .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+  .footer-grid h3 { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+  .footer-grid ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .footer-grid ul a { font-size: 14px; color: var(--muted); }
+  .footer-grid ul a:hover { color: var(--ink); }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 24px; flex-wrap: wrap; }
+  .footer-bottom .brand-name { font-size: 16px; }
+  .footer-bottom p { font-size: 13px; color: var(--muted); }
+
+  .toast {
+    position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px);
+    background: var(--dark); color: var(--paper); padding: 12px 20px; border-radius: 10px;
+    font-size: 14px; font-weight: 600; box-shadow: var(--shadow-lg); opacity: 0; pointer-events: none;
+    transition: opacity .25s ease, transform .25s ease; z-index: 100; max-width: calc(100% - 32px);
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1100px) {
+    .nav-links { gap: 16px; }
+    .wrap, .nav-inner { padding: 0 24px; }
+  }
+  @media (max-width: 960px) {
+    .nav-links, .nav-actions .link-plain, .nav-actions .btn-ghost { display: none; }
+    .nav-toggle { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--paper); }
+    .nav-links.open {
+      display: flex; flex-direction: column; align-items: flex-start; position: absolute; top: 80px; left: 0; right: 0;
+      background: var(--paper); border-bottom: 1px solid var(--line); padding: 16px 24px; gap: 14px; box-shadow: var(--shadow-lg);
+    }
+    .nav-links.open .dropdown-menu { position: static; box-shadow: none; border: none; padding-left: 12px; }
+    .header-wrap { position: relative; }
+    .hero h1 { font-size: 40px; line-height: 48px; }
+    .split, .split-dir, .planning-grid, .signup-card { grid-template-columns: 1fr; }
+    .split-left { border-right: none; border-bottom: 1px solid var(--line); }
+    .lang-grid { grid-template-columns: repeat(2, 1fr); }
+    .review-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    .section-head h2, .planning h2 { font-size: 32px; }
+    .free-card { padding: 32px; }
+    .signup-copy { padding: 40px 32px; }
+    .signup-panel { padding: 32px; }
+  }
+  @media (max-width: 640px) {
+    .wrap, .nav-inner { padding: 0 16px; }
+    .section { padding: 64px 0; }
+    .hero { padding: 48px 0 64px; }
+    .hero h1 { font-size: 32px; line-height: 40px; }
+    .hero-sub { font-size: 16px; line-height: 26px; }
+    .search-btn { width: 100%; }
+    .search-card { padding: 10px; }
+    .lang-grid, .benefits { grid-template-columns: 1fr; }
+    .price { text-align: left; }
+    .free-card { padding: 24px; }
+    .split-left, .split-right, .preview-bar { padding-left: 16px; padding-right: 16px; }
+    .lyric-full { height: auto; }
+    .lyric-block { height: auto; }
+    .lyric-lines { height: auto; }
+    .lyric-line { position: static; display: block; margin: 0 0 14px; white-space: normal; }
+    .lyric-line .chord { position: static; display: inline-block; margin-bottom: 4px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero h1 .br, .section-head h2 .br { display: none; }
+    .signup-panel, .signup-copy { padding: 28px 22px; }
+    .review-grid { gap: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ 1. TOP NAVIGATION (sticky, glassmorphic) ============ -->
+<header class="site">
+  <div class="header-wrap">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="Peniel Assembly home">
+        <span class="brand-mark"><span class="material-symbols-outlined" style="font-size:20px">music_note</span></span>
+        <span class="brand-name">Peniel Assembly</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#songs">Songs &amp; PPTs</a>
+        <div class="dropdown" id="langDropdown">
+          <button type="button" id="langToggle" aria-expanded="false" aria-haspopup="true">
+            Languages <span class="material-symbols-outlined" style="font-size:15px">expand_more</span>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <button type="button" data-lang="Tamil" role="menuitem">Tamil</button>
+            <button type="button" data-lang="Telugu" role="menuitem">Telugu</button>
+            <button type="button" data-lang="Hindi" role="menuitem">Hindi</button>
+            <button type="button" data-lang="Malayalam" role="menuitem">Malayalam</button>
+          </div>
+        </div>
+        <a href="#churches">Churches</a>
+        <a href="#artists">Tamil Artists</a>
+        <a href="#planning">Worship Planning</a>
+        <a href="#free">100% Free</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#signup" class="link-plain">Log In</a>
+        <a href="#add-artist" class="btn btn-ghost">+ Add Artist</a>
+        <a href="#signup" class="btn btn-primary">Start Free</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ 2. HERO & INTERACTIVE SEARCH HUB ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-inner">
+        <h1 class="display">Sunday Service Ready in <span class="br"><br></span>Minutes. Tamil, Telugu, Hindi &amp; Malayalam Lyrics + Clean PPTs.</h1>
+        <p class="hero-sub">Stop spending Saturday nights formatting slides or hunting for accurate regional lyrics. Find verified Christian song lyrics, church-ready PowerPoint decks, worship guides, and local church &amp; artist directories—all in one place.</p>
+
+        <div class="search-wrap">
+          <form class="search-card" id="searchForm" role="search">
+            <div class="search-field">
+              <span class="material-symbols-outlined">search</span>
+              <input type="text" id="searchInput" placeholder='Search by song title, first line, artist, language, or theme (e.g., "grace", "ஆராதனை", acoustic chords)...' aria-label="Search songs" />
+            </div>
+            <button type="submit" class="search-btn">Search</button>
+          </form>
+
+          <div class="filters">
+            <div class="filter-row" id="langFilters" role="group" aria-label="Filter by language">
+              <button type="button" class="pill active" data-filter-lang="All">All Languages</button>
+              <button type="button" class="pill" data-filter-lang="Tamil">Tamil</button>
+              <button type="button" class="pill" data-filter-lang="Telugu">Telugu</button>
+              <button type="button" class="pill" data-filter-lang="Hindi">Hindi</button>
+              <button type="button" class="pill" data-filter-lang="Malayalam">Malayalam</button>
+            </div>
+            <div class="filter-row" id="formatFilters" role="group" aria-label="Filter by resource format">
+              <button type="button" class="pill" data-filter-format="Lyrics Only">Lyrics Only</button>
+              <button type="button" class="pill accent active" data-filter-format="Ready PPT">Ready PPT</button>
+              <button type="button" class="pill" data-filter-format="Chords &amp; Beats">Chords &amp; Beats</button>
+              <button type="button" class="pill" data-filter-format="Worship Notes">Worship Notes</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <a href="#signup" class="btn btn-primary">Start Free — Build Your First Setlist</a>
+          <a href="#songs" class="btn btn-ghost">Explore Songs &amp; PPTs</a>
+        </div>
+      </div>
+
+      <!-- Visual Hero Preview Card: Split view lyrics + 16:9 projector PPT preview -->
+      <div class="preview-card" id="songs">
+        <div class="preview-bar">
+          <div class="preview-bar-left">
+            <span class="material-symbols-outlined" style="font-size:16px;color:#52525b">lyrics</span>
+            <h3>Ummai Pol Yaarum Illai — உம்மைப் போல் யாருமில்லை</h3>
+            <span class="lang-badge">Tamil + Transliteration</span>
+          </div>
+          <span class="key-text">Key: G Major • 72 BPM • 4/4</span>
+        </div>
+
+        <div class="split">
+          <!-- Left: formatted lyrics, chords & drum beat -->
+          <div class="split-left">
+            <div class="lyric-head">
+              <span class="verse-label">VERSE 1 • LYRICS &amp; CHORDS</span>
+              <button type="button" class="chord-toggle" id="chordToggle" aria-pressed="true">
+                <span class="material-symbols-outlined" style="font-size:13px">music_note</span>
+                <span id="chordLabel">Chords: On</span>
+              </button>
+            </div>
+
+            <div class="chord-strip">
+              <div class="chord-card">
+                <span class="material-symbols-outlined">piano</span>
+                <div>
+                  <small>Keyboard Chords</small>
+                  <span class="mono">G • D/F# • Em7 • C</span>
+                  <span class="desc">Warm Grand + Soft Pad</span>
+                </div>
+              </div>
+              <div class="chord-card">
+                <span class="material-symbols-outlined">album</span>
+                <div>
+                  <small>Drum Beat &amp; Groove</small>
+                  <span class="mono">4/4 Soft Ballad • 72 BPM</span>
+                  <span class="desc">8th-Note Ride • Kick 1 &amp; 3</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lyric-block lyric-full" id="lyricBlock">
+              <div class="lyric-stack show" data-chords="on">
+                <div style="padding:16px;display:flex;flex-direction:column;gap:16px">
+                  <div class="lyric-line-plain" style="font-size:18px;line-height:1.9;font-family:var(--font-tamil)">
+                    <span class="chord-wrap"><span class="chord">G</span></span>உம்மைப் போல் <br>
+                    <span class="chord-wrap"><span class="chord">D/F#</span></span>யாருமில்லை
+                  </div>
+                  <div style="font-size:18px;line-height:1.9;font-family:var(--font-tamil)">
+                    <span class="chord">Em7</span>இயேசுவே என் <br>
+                    <span class="chord">C</span>இரட்சகரே
+                  </div>
+                </div>
+              </div>
+              <div class="lyric-stack" data-chords="off" style="padding:16px;font-size:18px;line-height:1.9;font-family:var(--font-tamil)">
+                உம்மைப் போல் யாருமில்லை<br>
+                இயேசுவே என் இரட்சகரே
+              </div>
+            </div>
+
+            <div class="translit">
+              <h4>English Transliteration + Chords</h4>
+              <p>
+                <span class="c">[G]</span> Ummai pol <span class="c">[D/F#]</span> yaarum illai<br>
+                <span class="c">[Em7]</span> Yesuve en <span class="c">[C]</span> iratchagare<br>
+                <span class="c">[G]</span> Um kirubai <span class="c">[D]</span> endrum podhum<br>
+                <span class="c">[C]</span> Um anbu <span class="c">[D]</span> maaradhadhe
+              </p>
+            </div>
+
+            <div class="copy-row">
+              <button type="button" class="copy-btn" id="copyBtn">
+                <span class="material-symbols-outlined" style="font-size:16px">content_copy</span> Copy Lyrics &amp; Chords
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: live 16:9 projector slide preview with themes -->
+          <div class="split-right">
+            <div class="slide-meta">
+              <span>16:9 Projector Preview</span>
+              <span id="slideCounter">Slide 1 of 4 • Chorus</span>
+            </div>
+
+            <div class="theme-row">
+              <div class="label">Theme: <span id="themeName">Midnight Slate</span></div>
+              <div class="theme-buttons" id="themeButtons" role="group" aria-label="Choose PPT slide theme">
+                <button type="button" class="theme-btn active" data-theme="slate">Slate</button>
+                <button type="button" class="theme-btn" data-theme="charcoal">Charcoal</button>
+                <button type="button" class="theme-btn" data-theme="terracotta">Terracotta</button>
+                <button type="button" class="theme-btn" data-theme="alabaster">Alabaster</button>
+                <button type="button" class="theme-btn" data-theme="sage">Sage</button>
+                <button type="button" class="theme-btn" data-theme="parchment">Parchment</button>
+              </div>
+            </div>
+
+            <div class="slide" id="slide" style="--s-bg:#14181f;--s-fg:#f8fafc;--s-accent:#c87d32">
+              <span class="slide-tag" id="slideTag">Chorus</span>
+              <div class="slide-title" id="slideTitle">உம்மைப் போல் யாருமில்லை<br>இயேசுவே என் இரட்சகரே</div>
+              <div class="slide-sub" id="slideSub">Ummai pol yaarum illai • Yesuve en iratchagare</div>
+              <div class="slide-foot">Peniel Assembly • Worship Hub</div>
+            </div>
+
+            <div class="download-row">
+              <div class="slide-controls">
+                <button type="button" class="nav-btn" id="prevSlide" aria-label="Previous slide"><span class="material-symbols-outlined" style="font-size:15px">chevron_left</span></button>
+                <button type="button" class="nav-btn" id="nextSlide" aria-label="Next slide"><span class="material-symbols-outlined" style="font-size:15px">chevron_right</span></button>
+              </div>
+              <button type="button" class="download-btn" id="downloadBtn">
+                <span class="material-symbols-outlined" style="font-size:16px">download</span>
+                Download .PPTX (16:9)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. MULTI-LANGUAGE WORSHIP HUB (4-column grid) ============ -->
+  <section class="section languages" id="languages">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Languages</span>
+        <h2 class="display">Worship in the Heart Language of Your Congregation</h2>
+        <p>Clean regional script rendering, readable line breaks from the back row, and ready-to-project slides.</p>
+      </div>
+
+      <div class="lang-grid">
+        <article class="lang-card" id="lang-tamil">
+          <div class="native tamil">தமிழ்</div>
+          <div>
+            <h3>Tamil (தமிழ்)</h3>
+            <p>Classic hymns, contemporary Tamil praise, and Sunday liturgy slides formatted for clear projector legibility.</p>
+          </div>
+          <div class="browse"><button type="button" class="link-btn" data-browse="Tamil" style="font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:flex;justify-content:space-between;width:100%">Browse Tamil Songs <span>→</span></button></div>
+        </article>
+
+        <article class="lang-card" id="lang-telugu">
+          <div class="native telugu">తెలుగు</div>
+          <div>
+            <h3>Telugu (తెలుగు)</h3>
+            <p>Traditional and modern Telugu worship songs organized for effortless choir and projection flow.</p>
+          </div>
+          <div class="browse"><button type="button" data-browse="Telugu" style="font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:flex;justify-content:space-between;width:100%">Browse Telugu Songs <span>→</span></button></div>
+        </article>
+
+        <article class="lang-card" id="lang-hindi">
+          <div class="native hindi">हिन्दी</div>
+          <div>
+            <h3>Hindi (हिन्दी)</h3>
+            <p>Widely sung Hindi praise and worship tracks with structured verses, choruses, and bridges ready for slides.</p>
+          </div>
+          <div class="browse"><button type="button" data-browse="Hindi" style="font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:flex;justify-content:space-between;width:100%">Browse Hindi Songs <span>→</span></button></div>
+        </article>
+
+        <article class="lang-card" id="lang-malayalam">
+          <div class="native malayalam">മലയാളം</div>
+          <div>
+            <h3>Malayalam (മലയാളം)</h3>
+            <p>Reverent and contemporary Malayalam songs kept tidy so media teams spend time on worship, not slide alignment.</p>
+          </div>
+          <div class="browse"><button type="button" data-browse="Malayalam" style="font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:flex;justify-content:space-between;width:100%">Browse Malayalam Songs <span>→</span></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. TAMIL CHRISTIAN ARTISTS & LOCAL CHURCHES (split directory) ============ -->
+  <section class="section" id="artists" style="background:var(--paper)">
+    <div class="wrap split-dir">
+      <!-- Left: artists spotlight -->
+      <div>
+        <div class="dir-head">
+          <span class="eyebrow">Tamil Artists</span>
+          <h2 class="display">Spotlight on Tamil Christian Artists</h2>
+          <p>Behind every meaningful song is a writer, singer, or musician who carried a melody from a quiet room to hundreds of congregations. Explore Tamil Christian artists, their songs, and who wrote the tracks your team leads.</p>
+        </div>
+
+        <div style="margin-top:40px">
+          <div class="artist-card">
+            <div class="artist-info">
+              <div class="avatar">BI</div>
+              <div>
+                <h4>Pr. Benjamin Isaac</h4>
+                <p>Songwriter &amp; Acoustic • Chennai</p>
+              </div>
+            </div>
+            <span class="count-badge">38 songs</span>
+          </div>
+          <div class="artist-card">
+            <div class="artist-info">
+              <div class="avatar">AS</div>
+              <div>
+                <h4>Anita Samuel</h4>
+                <p>Worship Leader &amp; Vocalist • Madurai</p>
+              </div>
+            </div>
+            <span class="count-badge">24 songs</span>
+          </div>
+          <div class="artist-card">
+            <div class="artist-info">
+              <div class="avatar">DJ</div>
+              <div>
+                <h4>Daniel Jeyaraj</h4>
+                <p>Composer &amp; Choir Arranger • Coimbatore</p>
+              </div>
+            </div>
+            <span class="count-badge">52 songs</span>
+          </div>
+
+          <div class="add-artist-card" id="add-artist">
+            <div class="row">
+              <div class="add-icon"><span class="material-symbols-outlined">person_add</span></div>
+              <div>
+                <h4>Add a Tamil Christian Artist</h4>
+                <p>Submit a songwriter, choir, or worship musician to credit their work.</p>
+              </div>
+            </div>
+            <a href="#signup" class="btn btn-primary" style="margin-top:4px">Submit Profile <span class="material-symbols-outlined" style="font-size:16px">arrow_forward</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: churches directory -->
+      <div id="churches">
+        <div class="dir-head">
+          <span class="eyebrow">Churches</span>
+          <h2 class="display">Connect With Local Churches</h2>
+          <p>Discover churches across cities—view service timings, languages spoken, worship styles, and community updates in one clean directory.</p>
+        </div>
+
+        <div style="margin-top:40px">
+          <article class="church-card">
+            <div class="church-top">
+              <div>
+                <h4>New Hope Tamil Fellowship</h4>
+                <div class="church-meta"><span class="material-symbols-outlined">location_on</span> Anna Nagar West • Choir &amp; Acoustic Worship</div>
+              </div>
+              <span class="city-badge">Chennai</span>
+            </div>
+            <div class="church-meta" style="margin-top:12px"><span class="material-symbols-outlined">schedule</span> Sundays 8:30 AM &amp; 10:45 AM</div>
+            <div class="church-bottom">
+              <span class="lang-tag">Tamil • English</span>
+              <a href="#churches">View Church Profile →</a>
+            </div>
+          </article>
+
+          <article class="church-card">
+            <div class="church-top">
+              <div>
+                <h4>Grace Covenant Church</h4>
+                <div class="church-meta"><span class="material-symbols-outlined">location_on</span> Indiranagar • Contemporary &amp; Bilingual Liturgies</div>
+              </div>
+              <span class="city-badge">Bengaluru</span>
+            </div>
+            <div class="church-meta" style="margin-top:12px"><span class="material-symbols-outlined">schedule</span> Sundays 9:00 AM • 6:00 PM</div>
+            <div class="church-bottom">
+              <span class="lang-tag">Tamil • Hindi</span>
+              <a href="#churches">View Church Profile →</a>
+            </div>
+          </article>
+
+          <div class="dir-footer">
+            <span>Covering Chennai, Bengaluru, Coimbatore, Madurai &amp; Mumbai</span>
+            <a href="#churches">Browse Directory →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. WORSHIP PLANNING & REAL-WORLD VALUE ============ -->
+  <section class="section planning" id="planning">
+    <div class="wrap planning-grid">
+      <div class="planning-story">
+        <span class="eyebrow">Worship Planning</span>
+        <h2 class="display">Plan Services Without Last-Minute Chaos.</h2>
+        <p>Every media volunteer knows the pressure: five minutes before service starts, a song changes, or a slide's line break looks cramped on the main screen. Walk into Sunday rehearsal calm and ready.</p>
+        <a href="#planning" class="link-arrow">Explore Worship Planning Guides <span>→</span></a>
+      </div>
+
+      <div class="feature-stack">
+        <article class="feature">
+          <div class="feature-icon"><span class="material-symbols-outlined">co_present</span></div>
+          <div>
+            <h3>Pre-Formatted PPT Decks</h3>
+            <p>Balanced font sizing and clear Verse/Chorus/Bridge labels so operators never panic mid-service.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-icon"><span class="material-symbols-outlined">queue_music</span></div>
+          <div>
+            <h3>Setlist &amp; Service Flow Guides</h3>
+            <p>Structure opening praise, scripture tie-ins, key transitions, and reflective moments cleanly.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-icon"><span class="material-symbols-outlined">checklist</span></div>
+          <div>
+            <h3>Team Prep Checklists</h3>
+            <p>Practical notes shared across vocalists, musicians, and projection operators.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. 100% FREE FOR INDIAN CHURCHES ============ -->
+  <section class="section" id="free" style="background:var(--paper)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">100% Free</span>
+        <h2 class="display">100% Free for Every Indian Church &amp; Worship Team</h2>
+        <p>No subscriptions, no hidden fees, and no payment cards—built freely to serve churches and media volunteers across India.</p>
+      </div>
+
+      <div class="free-card">
+        <div class="free-head">
+          <div>
+            <div class="tag-row">
+              <span class="tag">100% Free • No Payments</span>
+              <span class="tag-code">PENIEL ASSEMBLY COMMUNITY</span>
+            </div>
+            <h3 class="display">Full Access for Individuals, Choirs &amp; Churches</h3>
+          </div>
+          <div class="price">
+            <div class="amt">₹0</div>
+            <div class="per">/ Free Forever</div>
+          </div>
+        </div>
+
+        <ul class="benefits">
+          <li><span class="material-symbols-outlined">check_circle</span> Unlimited 16:9 PPTX downloads across Tamil, Telugu, Hindi &amp; Malayalam</li>
+          <li><span class="material-symbols-outlined">check_circle</span> Full access to worship planning &amp; setlist flow guides</li>
+          <li><span class="material-symbols-outlined">check_circle</span> Free Indian church &amp; Tamil Christian artist directory listings</li>
+          <li><span class="material-symbols-outlined">check_circle</span> Save favorite songs, build Sunday setlists &amp; post reviews</li>
+        </ul>
+
+        <div class="free-foot">
+          <p>Zero payments required—sign up in seconds with your Gmail account.</p>
+          <a href="#signup" class="btn btn-primary">Sign Up Free with Gmail</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. COMMUNITY REVIEWS ============ -->
+  <section class="section reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2 class="display">Trusted by Media Teams, Worship Leaders &amp; Singers</h2>
+      </div>
+
+      <div class="review-grid">
+        <article class="review">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+            </div>
+            <blockquote style="margin-top:16px">“Earlier I used to copy lyrics from three different blogs and fix font sizes on ten slides every Friday night. Downloading clean PPTs here saved my weekends.”</blockquote>
+          </div>
+          <footer><strong>Karthik R.</strong><span>Media Volunteer, Chennai</span></footer>
+        </article>
+
+        <article class="review">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+            </div>
+            <blockquote style="margin-top:16px">“Having Tamil and Hindi worship songs alongside planning notes in one place makes coordinating our team so much smoother.”</blockquote>
+          </div>
+          <footer><strong>Rachel M.</strong><span>Worship Coordinator</span></footer>
+        </article>
+
+        <article class="review">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+            </div>
+            <blockquote style="margin-top:16px">“Love seeing Tamil Christian artists get proper space and credit instead of being buried in random search results.”</blockquote>
+          </div>
+          <footer><strong>Praveen S.</strong><span>Songwriter &amp; Choir Member</span></footer>
+        </article>
+      </div>
+
+      <div class="reviews-foot">
+        <a href="#signup">Used our lyrics or PPTs in your service? Leave a Review →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 8. BOTTOM SIGN-UP BOX (form: language, song lyrics, PPT download) ============ -->
+  <section class="signup" id="signup">
+    <div class="wrap">
+      <div class="signup-card">
+        <div class="signup-copy">
+          <span class="eyebrow" style="color:#e0a46a">Sign Up</span>
+          <h2 class="display">Sign Up Free With Your Gmail Account</h2>
+          <p>Save favorite songs, download PPTs faster, plan setlists, and contribute to the Peniel Assembly community. 100% free—no payments or credit card ever needed.</p>
+        </div>
+
+        <div class="signup-panel">
+          <button type="button" class="gmail-btn" id="gmailBtn">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.2l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.5 5.4 2.6 13.3l7.8 6C12.3 13.5 17.7 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.7 7.2l7.5 5.8c4.4-4 7-10 7-17.5z"/>
+              <path fill="#FBBC05" d="M10.4 28.7c-.5-1.4-.8-2.9-.8-4.7s.3-3.3.8-4.7l-7.8-6C.9 16.5 0 20.1 0 24s.9 7.5 2.6 10.7l7.8-6z"/>
+              <path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.7-4.2-13.6-9.9l-7.8 6C6.5 42.6 14.6 48 24 48z"/>
+            </svg>
+            Continue with Gmail
+          </button>
+
+          <div class="or-divider">or enter your details</div>
+
+          <form class="signup-form" id="signupForm" novalidate>
+            <div class="field">
+              <span class="lbl" id="langLabel">Primary Language</span>
+              <div class="options" role="radiogroup" aria-labelledby="langLabel" id="langOptions">
+                <input type="radio" name="language" id="lang-t" value="Tamil" checked />
+                <label for="lang-t">Tamil (தமிழ்)</label>
+                <input type="radio" name="language" id="lang-te" value="Telugu" />
+                <label for="lang-te">Telugu (తెలుగు)</label>
+                <input type="radio" name="language" id="lang-h" value="Hindi" />
+                <label for="lang-h">Hindi (हिन्दी)</label>
+                <input type="radio" name="language" id="lang-m" value="Malayalam" />
+                <label for="lang-m">Malayalam (മലയാളം)</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="lbl" for="songLyrics">Song Lyrics</label>
+              <input type="text" id="songLyrics" name="song lyrics" placeholder="e.g., Ummai Pol Yaarum Illai" />
+            </div>
+
+            <div class="field">
+              <label class="lbl" for="pptDownload">PPT Download</label>
+              <select id="pptDownload" name="ppt download">
+                <option value="Ready PPT (16:9)">Ready PPT (16:9)</option>
+                <option value="Lyrics Only">Lyrics only</option>
+              </select>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">Sign Up with Gmail</button>
+            <p class="fine">By signing up you agree to use the community content respectfully. No payment is ever required.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 9. FOOTER (4-column) ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>Languages</h3>
+        <ul>
+          <li><a href="#lang-tamil">Tamil</a></li>
+          <li><a href="#lang-telugu">Telugu</a></li>
+          <li><a href="#lang-hindi">Hindi</a></li>
+          <li><a href="#lang-malayalam">Malayalam</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Community</h3>
+        <ul>
+          <li><a href="#churches">Churches</a></li>
+          <li><a href="#add-artist">Add Tamil Artist</a></li>
+          <li><a href="#artists">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#planning">Worship Planning</a></li>
+          <li><a href="#planning">PPT Formatting Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Account</h3>
+        <ul>
+          <li><a href="#signup">Sign Up with Gmail</a></li>
+          <li><a href="#signup">Log In</a></li>
+          <li><a href="#signup">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div style="display:flex;align-items:center;gap:8px">
+        <span class="brand-name">Peniel Assembly</span>
+        <p>• 100% free Indian worship lyrics &amp; PPT community.</p>
+      </div>
+      <p>© 2026 Peniel Assembly. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  /* ===== Apps Script endpoint (deployed Web app) ===== */
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzmFqz9Hvcb7C4WQyZHgRVZgO3GfKKuYKumNnK4pi1aXF18Wnsn9XuqNr9mCCG5QnUf/exec";
+
+  /* ===== Helpers ===== */
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const toastEl = $('#toast');
+  let toastTimer;
+
+  function toast(message) {
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+  }
+
+  function setStatus(message, type) {
+    const el = $('#formStatus');
+    el.textContent = message;
+    el.className = 'form-status' + (type ? ' ' + type : '');
+  }
+
+  function scrollToId(id) {
+    const target = document.getElementById(id);
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* ===== Send data to Google Sheets (GET, opaque response, works from file://) ===== */
+  function submitToSheet(language, songLyrics, pptDownload) {
+    const url = SCRIPT_URL + "?" + new URLSearchParams({
+      "language": language,
+      "song lyrics": songLyrics,
+      "ppt download": pptDownload
+    });
+
+    return fetch(url, { method: "GET", mode: "no-cors" })
+      .then(() => showSuccess())
+      .catch(() => showError());
+  }
+
+  function showSuccess() {
+    setStatus("Thank you! Your request was saved.", "ok");
+    toast("Saved to your worship hub");
+    const btn = $('#submitBtn');
+    btn.disabled = false;
+    btn.textContent = 'Sign Up with Gmail';
+  }
+
+  function showError() {
+    setStatus("Something went wrong. Please check your connection and try again.", "err");
+    const btn = $('#submitBtn');
+    btn.disabled = false;
+    btn.textContent = 'Sign Up with Gmail';
+  }
+
+  /* ===== Mobile nav & language dropdown ===== */
+  const navLinks = $('#navLinks');
+  $('#navToggle').addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    $('#navToggle').setAttribute('aria-expanded', String(open));
+  });
+  navLinks.addEventListener('click', (e) => {
+    if (e.target.closest('a')) {
+      navLinks.classList.remove('open');
+      $('#navToggle').setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  const langDropdown = $('#langDropdown');
+  const langToggle = $('#langToggle');
+  langToggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const menu = langDropdown.querySelector('.dropdown-menu');
+    const open = menu.classList.toggle('open');
+    langToggle.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', (e) => {
+    if (!langDropdown.contains(e.target)) {
+      langDropdown.querySelector('.dropdown-menu').classList.remove('open');
+      langToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ===== Language selection: updates filters, form, and scrolls to the song preview ===== */
+  function setLanguage(lang) {
+    $$('#langFilters .pill').forEach(p => p.classList.toggle('active', p.dataset.filterLang === lang));
+    const radio = $$('#langOptions input[name="language"]').find(r => r.value === lang);
+    if (radio) radio.checked = true;
+    $('#songs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  $$('.dropdown-menu button[data-lang]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      langDropdown.querySelector('.dropdown-menu').classList.remove('open');
+      langToggle.setAttribute('aria-expanded', 'false');
+      setLanguage(btn.dataset.lang);
+    });
+  });
+
+  $$('[data-browse]').forEach(btn => {
+    btn.addEventListener('click', () => setLanguage(btn.dataset.browse));
+  });
+
+  $$('#langFilters .pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      $$('#langFilters .pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      const lang = btn.dataset.filterLang;
+      const radio = $$('#langOptions input[name="language"]').find(r => r.value === lang);
+      if (radio) radio.checked = true;
+    });
+  });
+
+  $$('#formatFilters .pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      $$('#formatFilters .pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      const select = $('#pptDownload');
+      select.value = btn.dataset.filterFormat === 'Lyrics Only' ? 'Lyrics Only' : 'Ready PPT (16:9)';
+    });
+  });
+
+  /* ===== Hero search: copies query into the sign-up form and scrolls there ===== */
+  $('#searchForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const q = $('#searchInput').value.trim();
+    if (!q) {
+      toast('Type a song title, first line, or artist to search');
+      $('#searchInput').focus();
+      return;
+    }
+    $('#songLyrics').value = q;
+    scrollToId('signup');
+    toast('Search saved. Sign up to download the PPT.');
+  });
+
+  /* ===== Lyrics chord toggle & copy ===== */
+  const chordToggle = $('#chordToggle');
+  chordToggle.addEventListener('click', () => {
+    const on = chordToggle.getAttribute('aria-pressed') === 'true';
+    chordToggle.setAttribute('aria-pressed', String(!on));
+    $('#chordLabel').textContent = on ? 'Chords: Off' : 'Chords: On';
+    $$('#lyricBlock .lyric-stack').forEach(s => {
+      const isChordView = s.dataset.chords === 'on';
+      s.classList.toggle('show', on ? !isChordView : isChordView);
+    });
+  });
+
+  $('#copyBtn').addEventListener('click', async () => {
+    const text = "உம்மைப் போல் யாருமில்லை\nஇயேசுவே என் இரட்சகரே\nஉம் கிருபை என்றும் போதும்\nஉம் அன்பு மாறாததே";
+    try {
+      await navigator.clipboard.writeText(text);
+      toast('Lyrics copied');
+    } catch (err) {
+      toast('Copy not available in this browser');
+    }
+  });
+
+  /* ===== Slide preview: themes and prev/next ===== */
+  const THEMES = {
+    slate:      { name: 'Midnight Slate', bg: '#14181f', fg: '#f8fafc', accent: '#c87d32' },
+    charcoal:   { name: 'Charcoal',       bg: '#1c1917', fg: '#faf9f6', accent: '#e0a46a' },
+    terracotta: { name: 'Terracotta',     bg: '#604022', fg: '#ffeee2', accent: '#ffeee2' },
+    alabaster:  { name: 'Alabaster',      bg: '#faf9f6', fg: '#18181b', accent: '#8e4e00' },
+    sage:       { name: 'Sage',           bg: '#5f7a63', fg: '#f6f4ef', accent: '#ffeee2' },
+    parchment:  { name: 'Parchment',      bg: '#f1efea', fg: '#2e1500', accent: '#8e4e00' }
+  };
+
+  /* Slide text uses the lyric lines from the Figma design. Slides 3 and 4 are placeholders for you to fill in. */
+  const SLIDES = [
+    { tag: 'Chorus',  title: 'உம்மைப் போல் யாருமில்லை<br>இயேசுவே என் இரட்சகரே', sub: 'Ummai pol yaarum illai • Yesuve en iratchagare' },
+    { tag: 'Verse 1', title: 'உம் கிருபை என்றும் போதும்<br>உம் அன்பு மாறாததே', sub: 'Um kirubai endrum podhum • Um anbu maaradhadhe' },
+    { tag: 'Verse 2', title: 'Verse 2 lyrics go here', sub: 'Add the next verse' },
+    { tag: 'Bridge',  title: 'Bridge lyrics go here', sub: 'Add the bridge' }
+  ];
+
+  let slideIndex = 0;
+  let currentTheme = 'slate';
+
+  function renderSlide() {
+    const s = SLIDES[slideIndex];
+    $('#slideTag').textContent = s.tag;
+    $('#slideTitle').innerHTML = s.title;
+    $('#slideSub').textContent = s.sub;
+    $('#slideCounter').textContent = `Slide ${slideIndex + 1} of ${SLIDES.length} • ${s.tag}`;
+  }
+
+  function applyTheme(key) {
+    const t = THEMES[key];
+    currentTheme = key;
+    const slide = $('#slide');
+    slide.style.setProperty('--s-bg', t.bg);
+    slide.style.setProperty('--s-fg', t.fg);
+    slide.style.setProperty('--s-accent', t.accent);
+    slide.style.background = t.bg;
+    slide.style.color = t.fg;
+    $('#themeName').textContent = t.name;
+    $$('#themeButtons .theme-btn').forEach(b => b.classList.toggle('active', b.dataset.theme === key));
+  }
+
+  $$('#themeButtons .theme-btn').forEach(btn => {
+    btn.addEventListener('click', () => applyTheme(btn.dataset.theme));
+  });
+  $('#prevSlide').addEventListener('click', () => {
+    slideIndex = (slideIndex - 1 + SLIDES.length) % SLIDES.length;
+    renderSlide();
+  });
+  $('#nextSlide').addEventListener('click', () => {
+    slideIndex = (slideIndex + 1) % SLIDES.length;
+    renderSlide();
+  });
+
+  /* PPT download button: records the request and points to the sign-up form */
+  $('#downloadBtn').addEventListener('click', () => {
+    const lang = ($$('#langOptions input[name="language"]').find(r => r.checked) || {}).value || 'Tamil';
+    const lyrics = $('#songLyrics').value.trim() || 'Ummai Pol Yaarum Illai';
+    submitToSheet(lang, lyrics, 'Ready PPT (16:9) - requested');
+    toast('Download request saved. Sign up to keep your PPT library.');
+  });
+
+  /* ===== Sign-up: Gmail button scrolls to the form; form submits to Sheets ===== */
+  $('#gmailBtn').addEventListener('click', () => {
+    $('#songLyrics').focus({ preventScroll: true });
+    toast('Gmail sign-in is coming soon. Fill in the form below to save your details.');
+  });
+
+  $('#signupForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const language = ($$('#langOptions input[name="language"]').find(r => r.checked) || {}).value || '';
+    const songLyrics = $('#songLyrics').value.trim();
+    const pptDownload = $('#pptDownload').value;
+
+    if (!songLyrics) {
+      setStatus('Please enter a song name or lyrics to continue.', 'err');
+      $('#songLyrics').focus();
+      return;
+    }
+
+    setStatus('Saving...', '');
+    const btn = $('#submitBtn');
+    btn.disabled = true;
+    btn.textContent = 'Saving...';
+
+    submitToSheet(language, songLyrics, pptDownload);
+  });
+
+  /* ===== Init ===== */
+  renderSlide();
+  applyTheme('slate');
+</script>
+</body>
+</html>
